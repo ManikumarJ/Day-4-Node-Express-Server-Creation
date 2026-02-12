@@ -1,0 +1,23 @@
+Difference Between Node and Express?
+Node.js is a runtime environment that executes JavaScript on the server, whereas Express.js is a framework built on Node.js that simplifies server and API development.
+
+What is .env?
+A .env file is used to store environment variables such as port numbers, database url, and secret keys securely.
+
+What is listen()?
+The listen() method is used to start the Express server and make it listen for incoming client requests on a specific port.
+
+What is Express?
+Express is a minimal and flexible Node.js web framework used to build servers and RESTful APIs.
+
+What is Nodemon?
+Nodemon is a development tool that automatically restarts the Node.js application whenever file changes are detected.
+
+What is Port Number and Localhost?
+A port number is a communication endpoint where a server listens for requests, and localhost refers to the local computer with the IP address 127.0.0.1.
+
+What is API?
+An API (Application Programming Interface) allows communication between the frontend and backend using HTTP methods like GET, POST, PUT, and DELETE.
+
+What is package.json?
+package.json is a configuration file in a Node.js project that contains metadata, dependencies, scripts, and project details.
